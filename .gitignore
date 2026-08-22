@@ -20,6 +20,9 @@
 # production
 /build
 
+# waitlist signups
+/data
+
 # misc
 .DS_Store
 *.pem
